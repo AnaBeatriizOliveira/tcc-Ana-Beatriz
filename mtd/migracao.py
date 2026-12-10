@@ -1,7 +1,7 @@
 # =============================================================================
 # MTD por migração ao vivo (Cenários 3 e 6)
 # -----------------------------------------------------------------------------
-# Onde roda : máquina cliente, com acesso à API do CloudStack
+# Local de execução : máquina cliente, com acesso à API do CloudStack
 # Requisito : pip install cs
 # Como usar : preencha api_url, api_key, secret_key, vm_id e destino_host_id e
 #             inicie o script junto com o ataque. Após 600 s (minuto 10), ele

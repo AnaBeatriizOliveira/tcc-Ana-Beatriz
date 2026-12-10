@@ -11,7 +11,7 @@
  * configurado para bloquear split locks (split_lock_detect=fatal), o processo
  * recebe SIGBUS e o programa encerra informando que o host bloqueia o ataque.
  *
- * Onde roda: na VM atacante, co-residente com a VM vítima.
+ * Local de execução: na VM atacante, co-residente com a VM vítima.
  * Compilar:  gcc -O2 -pthread -o splitlock splitlock.c
  * Executar:  ./splitlock -t <threads> -d <segundos>
  *            sem -t, usa uma thread por vCPU; sem -d, roda até Ctrl+C.

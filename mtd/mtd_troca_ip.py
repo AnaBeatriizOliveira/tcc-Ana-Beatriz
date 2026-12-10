@@ -1,13 +1,13 @@
 # =============================================================================
 # MTD por troca de endereço IP (Cenário 4)
 # -----------------------------------------------------------------------------
-# Onde roda : máquina cliente, com acesso à API do CloudStack
+# Local de execução : máquina cliente, com acesso à API do CloudStack
 # Requisito : pip install cs
 # Como usar : rode antes o verificar_ids.py para conferir os IDs; depois inicie
 #             este script junto com o ataque. Os passos executados no minuto 10
 #             estão descritos no bloco de comentários abaixo.
 # Saída     : alvo.txt com o IP da nova VM (lido pela sonda) e o resumo dos
-#             tempos de cada etapa (Tabela 6 do TCC).
+#             tempos de cada etapa (Tabela 6 da monografia).
 # =============================================================================
 
 import os

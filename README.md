@@ -12,7 +12,7 @@ O estudo avalia empiricamente dois mecanismos de *Moving Target Defense* (MTD), 
 
 ## Estrutura
 
-| Pasta | Conteúdo | Onde roda |
+| Pasta | Conteúdo | Local de execução |
 |---|---|---|
 | [`locust/`](locust) | Ataque DoS (HTTP GET flood) com o Locust | Máquina cliente |
 | [`splitlock/`](splitlock) | Programa em C que provoca *split locks* | VM atacante |
@@ -40,7 +40,7 @@ Cada cenário durou 20 minutos e seguiu a mesma sequência:
 4. **MTD (cenários com defesa):** o *script* correspondente (`mtd/migracao.py` ou `mtd/mtd_troca_ip.py`) é iniciado junto e aguarda 600 segundos antes de acionar o mecanismo, de modo que a defesa ocorre no minuto 10.
 5. **Encerramento:** ao fim dos 20 minutos, os programas são finalizados e os arquivos CSV e de registro são recolhidos. Os CSVs da VM vítima são baixados pelo próprio servidor web (`curl -O http://<IP_DA_VITIMA>/<arquivo>.csv`).
 
-A coluna `Timestamp` dos CSVs e o horário registrado pela sonda permitem alinhar todas as séries no tempo. Os seis cenários e seus parâmetros estão descritos na Seção 4.5 do TCC.
+A coluna `Timestamp` dos CSVs e o horário registrado pela sonda permitem alinhar todas as séries no tempo. Os seis cenários e seus parâmetros estão descritos na Seção 4.5 da monografia.
 
 ## Requisitos
 

@@ -10,7 +10,7 @@
 # endereço da VM vítima; no cenário de troca de IP, o script mtd_troca_ip.py
 # grava nele o endereço da nova VM, e a sonda passa a consultá-la.
 #
-# Onde roda: na máquina cliente (Windows, PowerShell), na mesma pasta do
+# Local de execução: na máquina cliente (Windows, PowerShell), na mesma pasta do
 #            alvo.txt e do mtd_troca_ip.py.
 # Antes:     Set-Content alvo.txt <IP_DA_VITIMA>
 # Execução:  powershell -ExecutionPolicy Bypass -File sonda.ps1

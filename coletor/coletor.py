@@ -8,7 +8,7 @@
 # desde o início da coleta. A coluna Timestamp (época Unix) permite alinhar
 # estes dados aos registros do Locust, da sonda e do script de MTD.
 #
-# Onde roda: na VM vítima, dentro de /var/www/html, para que o CSV possa ser
+# Local de execução: na VM vítima, dentro de /var/www/html, para que o CSV possa ser
 #            baixado por HTTP ao final do experimento.
 # Execução:  nohup python coletor.py <arquivo_saida.csv> > /dev/null 2>&1 &
 # Duração:   1.200 amostras (20 minutos).

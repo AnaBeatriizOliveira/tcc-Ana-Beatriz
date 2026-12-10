@@ -1,7 +1,7 @@
 # =============================================================================
 # Ataque DoS na camada de aplicação (HTTP GET flood) com o Locust
 # -----------------------------------------------------------------------------
-# Onde roda : máquina cliente (fora da nuvem)
+# Local de execução : máquina cliente (fora da nuvem)
 # O que faz : cada usuário simulado envia requisições GET à página inicial do
 #             servidor web da VM vítima, com intervalo de 0,1 a 0,3 s entre elas.
 # Como usar : locust -f locustfile.py --headless -u 5000 -r <taxa> \

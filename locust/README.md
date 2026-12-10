@@ -4,7 +4,7 @@
 
 **Requisito:** `pip install locust`
 
-**Execução usada no TCC (5.000 usuários, 20 minutos):**
+**Execução utilizada nos experimentos (5.000 usuários, 20 minutos):**
 
 ```bash
 locust -f locustfile.py --headless -u 5000 -r <taxa_de_criacao> --run-time 20m \

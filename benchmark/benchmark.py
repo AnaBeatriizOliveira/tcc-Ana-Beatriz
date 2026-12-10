@@ -8,7 +8,7 @@
 # depende do barramento de memória e, por isso, cai quando outra VM do mesmo
 # host provoca split locks.
 #
-# Onde roda: na VM vítima, nos cenários de split lock.
+# Local de execução: na VM vítima, nos cenários de split lock.
 # Execução:  nohup python benchmark.py <arquivo_saida.csv> > /dev/null 2>&1 &
 # Duração:   20 minutos.
 # Requer Python 2 (usa xrange).
