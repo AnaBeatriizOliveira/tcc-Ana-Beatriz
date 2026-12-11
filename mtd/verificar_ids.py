@@ -1,8 +1,8 @@
 # =============================================================================
 # Verificação dos IDs usados no mtd_troca_ip.py
 # -----------------------------------------------------------------------------
-# Apenas consulta a API do CloudStack (não cria nem destrói nada) e confirma
-# que a VM, o template, a oferta de serviço, a zona e a rede existem.
+# Apenas consulta a API do CloudStack e confirma
+# que a VM, template, oferta de serviço, zona e a rede existem.
 # =============================================================================
 
 # Confere os IDs usados no mtd_troca_ip.py SEM criar nem destruir nada.
